@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Task Manager</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="task-manager-heading">Mini Task Manager</h1>
+    </header>
+    <main>
+        <section class="cpu-section">
+            <h2 class="section-heading">CPU Monitor</h2>
+            <div class="metrics cpu-metrics">
+                <div class="metric-card">
+                    <h4 class="metric-name">Brand</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+                <div class="metric-card">
+                    <h4 class="metric-name">Cores</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+                <div class="metric-card">
+                    <h4 class="metric-name">Speed</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+                <div class="metric-card">
+                    <h4 class="metric-name">CPU Usage</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+            </div>
+        </section>
+        <section class="memory-section">
+            <h2 class="section-heading">Memory Monitor</h2>
+            <div class="metrics memory-metrics">
+                <div class="metric-card">
+                    <h4 class="metric-name">Total Memory</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+                <div class="metric-card">
+                    <h4 class="metric-name">Used Memory</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+                <div class="metric-card">
+                    <h4 class="metric-name">Free Memory</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+                <div class="metric-card">
+                    <h4 class="metric-name">Memory Usage</h4>
+                    <h3 class="metric-value">Loading...</h3>
+                </div>
+            </div>
+        </section>
+        <section class="process-section">
+            <h2 class="section-heading">Processes Monitor</h2>
+            <table border="1" class="process-table">
+                <thead>
+                    <tr>
+                        <th class="process-table-th">Process ID</th>
+                        <th class="process-table-th">Process Name</th>
+                        <th class="process-table-th">CPU Usage</th>
+                        <th class="process-table-th">Memory Usage</th>
+                        <th class="process-table-th">Kill Process</th>
+                    </tr>
+                </thead>
+                <tbody class="process-table-body">
+                    <tr>
+                        <td class="process-table-td">Loading...</td>
+                        <td class="process-table-td">Loading...</td>
+                        <td class="process-table-td">Loading...</td>
+                        <td class="process-table-td">Loading...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="scripts/cpu-metrics.js"></script>
+    <script src="scripts/memory-metrics.js"></script>
+    <script src="scripts/processes.js"></script>
+</body>
+
+</html>

@@ -11,7 +11,7 @@ const processesRouter = require('./routes/process');
 // middlewares
 app.use(express.json());
 app.use(cors({ origin: 'http://localhost:5500' }));
-app.use(morgan());
+app.use(morgan('dev'));
 
 // routes
 app.use('/cpu', cpuRouter);

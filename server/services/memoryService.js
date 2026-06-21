@@ -3,7 +3,7 @@ const systemInfo = require('systeminformation');
 const getMemoryInfoService = async () => {
     const { total, used, free } = await systemInfo.mem();
 
-    const giga = 1000000000;
+    const giga = 1073741824;
 
     const totalGB = Number((total / giga).toFixed(2));
     const usedGB = Number((used / giga).toFixed(2));
