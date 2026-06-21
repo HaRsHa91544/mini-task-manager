@@ -1,0 +1,12 @@
+{
+    "dependencies": {
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "ps-node": "^0.1.6",
+        "systeminformation": "^5.31.7"
+    },
+    "workspaces": [
+        "server",
+        "client"
+    ]
+}
